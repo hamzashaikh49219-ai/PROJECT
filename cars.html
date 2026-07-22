@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAK WHEELS</title>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("WhatsApp\ Image\ 2026-01-08\ at\ 10.28.45\ PM.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    padding-top:150px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    height:80px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    font-family:"Fredoka One", cursive;
+    color: #f5ff5f;
+    backdrop-filter:blur(4px);
+    z-index:11;
+    letter-spacing:3px;
+}
+
+nav{
+    position:fixed;
+    top:80px;
+    width:100%;
+    height:70px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    backdrop-filter:blur(4px);
+    z-index:10;
+    font-family:"Fredoka One", cursive;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    padding:10px 20px;
+   
+    text-decoration:none;
+    color:white;
+    border:1px solid rgba(255,255,255,0.6);
+    transition: 0.5s;
+}
+
+nav a:hover{
+    border-color:#f5ff5f;
+}
+
+
+.content{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.car-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:90px;
+}
+
+/* CAR ITEM */
+.car-item{
+    text-align:center;
+}
+
+/* IMAGE BOX */
+.car-img{
+    width:220px;
+    height:220px;
+    border:1px solid rgba(255,255,255,0.6);
+    padding:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    overflow:hidden;
+    border-radius:20px;
+}
+.car-img img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+.buy-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:8px 22px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.6);
+    color:white;
+    text-decoration:none;
+    font-family:"Fredoka One", cursive;
+}
+
+.buy-btn:hover{
+    color:#f5ff5f;
+    border-color:#f5ff5f;
+}
+footer{
+    margin-top:50px;
+    padding:15px;
+    text-align:center;
+    color:white;
+    letter-spacing:1px;
+}
+</style>
+</head>
+
+<body>
+
+<header>PAK WHEELS</header>
+
+<nav>
+<ul>
+<li><a href="index.html">HOME</a></li>
+<li><a href="about.html">ABOUT</a></li>
+<li><a href="cars.html">CARS</a></li>
+<li><a href="contact.html">CONTACT</a></li>
+</ul>
+</nav>
+
+<div class="content">
+<div class="car-grid">
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\download.jpg">
+</div>
+<a href="#" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\pexels-mikebirdy-20212584.jpg">
+</div>
+<a href="c:\Users\user\Desktop\HTML\CSS\SIGN IN.HTML" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\pexels-broderick-armbrister-1186919-6462662 (1).jpg">
+</div>
+<a href="#" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\pexels-ryan-west-838532-1719647.jpg">
+</div>
+<a href="#" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\pexels-mikebirdy-112460.jpg">
+</div>
+<a href="#" class="buy-btn">BUY NOW</a>
+</div>
+
+<div class="car-item">
+<div class="car-img">
+<img src="c:\Users\user\Desktop\HTML\IMAGES\pexels-lynxexotics-3764984.jpg">
+</div>
+<a href="#" class="buy-btn">BUY NOW</a>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 PAK WHEELS. All Rights Reserved.
+</footer>
+
+</body>
+</html>
